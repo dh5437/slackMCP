@@ -1,0 +1,46 @@
+# env files
+.env
+.env.*
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# virtualenvs
+.venv/
+venv/
+ENV/
+
+# caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# dotenv local variants
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# os/editor
+.DS_Store
+.idea/
+.vscode/
+
+# builds/artifacts
+dist/
+build/
+*.egg-info/
+
+# coverage
+coverage/
+.coverage
+htmlcov/
+
+# logs
+*.log
+
+# local data
+data/
+*.sqlite
